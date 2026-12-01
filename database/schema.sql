@@ -1,0 +1,2 @@
+-- Marketday database tables are created and upgraded automatically by server.js.
+-- This file is a reference; use the Render PostgreSQL connection configured by render.yaml.
